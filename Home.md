@@ -26,6 +26,8 @@ The corresponding commands are
 * `add catfood`
 * `add cornflakes`
 * `add honeyjar`
+* `add hotcocoabox`
+* `add hotcocoacup`
 * `add ricecooked`
 * `add riceraw`
 * `add spam`
