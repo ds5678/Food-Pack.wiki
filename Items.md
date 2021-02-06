@@ -48,6 +48,12 @@ Contains 8 [servings](https://github.com/ds5678/ModComponent/wiki/servings) and 
 Very sweet. Will make you thirsty.  
 Contains 10 [servings](https://github.com/ds5678/ModComponent/wiki/servings).
 
+# Hot Cocoa Box and Hot Cocoa Cup
+
+These are new!
+
+Each box contains 8 packets which can each be cooked into a Cup of Hot Cocoa.
+
 # Raw Rice
 <img src="https://raw.githubusercontent.com/ds5678/Food-Pack/master/Unity/Assets/InventoryGridIcons/ico_GearItem__RiceRaw.png" height="200">
 
