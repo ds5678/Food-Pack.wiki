@@ -1,53 +1,9 @@
-# Contents
-
-This mod consists of 
-- one Unity AssetBundle ("food-pack.unity3d") containing the models and other graphical assets.
-- one Wwise SoundBank ("food-pack.bnk") containing the audio assets.
-
-All files are provided as one zip file ("FoodPack-[version].zip"), containing the right files in the right structure. That zip only needs to be extracted into the "mods" folder.
-
-"FoodPack-with-dependencies-[version].zip" contains everything from the zip file above, plus all of the mods Food-Pack depends on in the correct version.
-
-The current version of both zip files can always be found under [Releases](https://github.com/ds5678/Food-Pack/releases/latest)
-
-# ModLoader
-
-Using this mod requires the [Mod Loader](https://github.com/zeobviouslyfakeacc/ModLoaderInstaller) for injection into the game.<br/>
-Install it according to its instructions before installing this mod.
-
-> ### Note:
-> If you need help with this step, try this [tutorial](https://github.com/ds5678/ModComponent/wiki/Installing-Mod-Loader)
-
-# Prerequisites
-
-> ### Note:
-> If you are installing "FoodPack-with-dependencies" you don't need to install these prerequistes and can skip this step.
-
-This mod uses other infrastructure mods for proper integration. These need to be installed as well.
-- AssetLoader, [version 1.0.3](https://github.com/ds5678/AssetLoader/releases/tag/1.0.3)
-- ModComponent, [version 1.2.1](https://github.com/ds5678/ModComponent/releases/tag/1.2.1)
-
-### DeveloperConsole
-If you want / need to spawn food items manually, you will also want [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console), but this is not a strict requirement.
-
-# Installation
-
-* Copy "FoodPack-[version].zip" or "FoodPack-with-dependencies-[version].zip" into the "mods" folder.
-* Unpack the zip file into this folder.
-* Delete the zip file.
-
-When done, your "mods" folder should contain this
-
-    MODS
-    |   AssetLoader.dll
-    |   ModComponentAPI.dll
-    |   ModComponentMapper.dll
-    |   
-    \---auto-mapped
-        \---Food-Pack
-                food-pack.bnk
-                food-pack.unity3d
-
-
-> ### Note:
-> If you need more help finding the right files and folders to copy them to, try this [tutorial](https://github.com/ds5678/ModComponent/wiki/Installing-a-Mod).
+1. If you haven't done so already, install MelonLoader by downloading and running MelonLoader.Installer.exe
+2. If you haven't done so already, download the latest version of ModComponentAPI.dll and ModComponentMapper.dll from its releases page
+3. If you haven't done so already, download the latest version of AssetLoader.dll from its releases page
+4. If you haven't done so already, move ModComponentAPI.dll, ModComponentMapper.dll, and AssetLoader.dll into the Mods folder in your TLD install directory
+5. Run The Long Dark once. It should generate some subfolders in your mods folder.
+6. Download Food-Pack.zip from the releases page
+7. Extract its contents. Doesn't matter where.
+8. Move Food-Pack_Automapped into the auto-mapped folder within your mods folder.
+9. Move Food-Pack.txt into the gear-spawns folder within your mods folder.
