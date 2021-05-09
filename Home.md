@@ -2,7 +2,7 @@
 
 ![All food items](https://raw.githubusercontent.com/ds5678/Food-Pack/master/Images/showcase-all.png)
 
-This mod adds several [[food and drink items|items]].
+This mod adds several food and drink items.
 
 # Finding Items
 
