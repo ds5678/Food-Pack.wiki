@@ -1,6 +1,6 @@
 # Food-Pack for The Long Dark
 
-![All food items](https://raw.githubusercontent.com/ds5678/Food-Pack/master/Images/showcase-all.jpg)
+![All food items](https://raw.githubusercontent.com/ds5678/Food-Pack/master/Images/showcase-all.png)
 
 This mod adds several [[food and drink items|items]].
 
@@ -17,27 +17,42 @@ Using the [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Consol
 The corresponding commands are
 * `add auroraenergydrink`
 * `add beerbottle`
+* `add bread`
 * `add cannedchili`
 * `add cannedmangos`
 * `add cannedpears`
-* `add cannedpineapples` 
+* `add cannedpineapples`
 * `add cannedspaghetti`
 * `add cannedstew`
 * `add catfood`
+* `add catfoodsmall`
+* `add cerealhoney`
+* `add cerealwholegrain`
+* `add cookies`
 * `add cornflakes`
+* `add cupmilk`
+* `add drymilkpacket`
+* `add forsakenspirits`
+* `add forsakenspiritsplastic`
 * `add honeyjar`
+* `add hotcocoabag`
 * `add hotcocoabox`
 * `add hotcocoacup`
+* `add modchocolatebar`
+* `add modsyrup`
+* `add mountainsoda`
+* `add mountainsodaplastic`
+* `add redwinebottle`
 * `add ricecooked`
 * `add riceraw`
 * `add spam`
+* `add vodkabottle`
 * `add whiskyflask`
 
 # Using Food Items
 
 All food and drink items in this pack should behave exactly like pre-existing ones and are consumed in the exact same way.
 
-> Some items use the feature [Servings](https://github.com/ds5678/ModComponent/wiki/Servings) from ModComponents.<br/>
 > Some items use the feature [Alcohol](https://github.com/ds5678/ModComponent/wiki/Alcohol) from ModComponents.<br/>
 
 # Installation
